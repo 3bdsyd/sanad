@@ -12,7 +12,7 @@ flutter build ios --release --no-codesign
 open ios/Runner.xcworkspace
 ```
 
-في Xcode اختر Runner ثم Signing & Capabilities، وسجّل الدخول بحساب Apple Developer المدفوع الذي يملك التطبيق. اختر فريق المالك ومعرّف `com.jobsnad.snad` مع Automatic Signing. لا تستعمل فريق التجربة المجاني لنسخة المتجر.
+في Xcode اختر Runner ثم Signing & Capabilities، وسجّل الدخول بحساب Apple Developer المدفوع الذي يملك التطبيق. اختر فريق المالك ومعرّف `com.jobsnad.snad.ios` مع Automatic Signing. لا تستعمل فريق التجربة المجاني لنسخة المتجر.
 
 اختر Any iOS Device (arm64)، ثم Product → Archive. من Organizer اختر Validate App، وبعد نجاح الفحص Distribute App → App Store Connect → Upload. لا ترسل للمراجعة قبل تجهيز صفحة التطبيق.
 

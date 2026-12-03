@@ -25,11 +25,11 @@ else
   exit 69
 fi
 
-printf 'Configuring Snad (com.jobsnad.snad) for Firebase project %s.\n' "$1"
+printf 'Configuring Snad (iOS com.jobsnad.snad.ios / Android com.jobsnad.snad) for Firebase project %s.\n' "$1"
 "${sanad_flutterfire[@]}" configure \
   --project="$1" \
   --platforms=ios,android \
-  --ios-bundle-id=com.jobsnad.snad \
+  --ios-bundle-id=com.jobsnad.snad.ios \
   --ios-target=Runner \
   --android-package-name=com.jobsnad.snad \
   --out=lib/firebase_options.dart \

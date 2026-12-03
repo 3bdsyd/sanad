@@ -58,10 +58,10 @@ class DefaultFirebaseOptions {
   );
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyAklGtpiIGhUdvevFGNDR9VGGqn7-jSjtM',
-    appId: '1:377548025897:ios:cd3a2efd884c58a36bac38',
+    appId: '1:377548025897:ios:6ea1850a43a9c4f46bac38',
     messagingSenderId: '377548025897',
     projectId: 'snd-project-8794b',
     storageBucket: 'snd-project-8794b.firebasestorage.app',
-    iosBundleId: 'com.jobsnad.snad',
+    iosBundleId: 'com.jobsnad.snad.ios',
   );
 }

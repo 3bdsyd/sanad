@@ -1,3 +1,5 @@
+> تحديث 3 ديسمبر 2026: معرّف iOS الجديد `com.jobsnad.snad.ios`، وتطبيق Firebase الجديد `1:377548025897:ios:6ea1850a43a9c4f46bac38`. Android بقي كما هو. التفاصيل الأقدم أدناه تاريخية لمعرّف iOS السابق. [تسليم الرفع والديب لينك](ios-bundle-handoff.md).
+
 # Firebase لتطبيق سند
 
 أضيفت حزمة `firebase_core` الرسمية وتهيئة آمنة في [firebase_bootstrap.dart](../lib/core/firebase_bootstrap.dart). معرّف Android وiOS الحالي هو `com.jobsnad.snad` ضمن مشروع Firebase `snd-project-8794b`، رقم المشروع `377548025897`. تطبيقَا Android وiOS بالمعرّف `com.jobsnad.snad` مسجّلان في Firebase، وهذه هي معرّفات التطبيق وإعداداتهما الحالية.

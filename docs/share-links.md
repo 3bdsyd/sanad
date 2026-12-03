@@ -18,7 +18,7 @@
 1. رفع مجلد `build/web` بما فيه `.well-known/`.
 2. استبدال `TEAMID` في `.well-known/apple-app-site-association` بـ Apple Team ID من حساب المطوّر.
 3. استبدال قيمة `REPLACE_…` في `.well-known/assetlinks.json` ببصمة SHA-256 لشهادة **توقيع التطبيق المثبّت**. عند التوزيع عبر Play App Signing استخدم شهادة App signing من Play Console، وليس شهادة upload وحدها. يمكن إضافة أكثر من شهادة عند وجود قنوات توزيع فعلية مختلفة. [مرجع Android الرسمي](https://developer.android.com/training/app-links/configure-assetlinks).
-4. تفعيل Associated Domains على الـ Apple Developer App ID لـ `com.jobsnad.snad`.
+4. تفعيل Associated Domains على الـ Apple Developer App ID لـ `com.jobsnad.snad.ios`.
 
 بدون الخطوتين 2–4 يبقى الرابط يفتح المتصفح دائماً؛ التطبيق يفتح الرابط فقط بعد توثيق الدومين.
 
